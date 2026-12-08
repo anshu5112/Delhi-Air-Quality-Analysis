@@ -1,0 +1,21 @@
+{
+  "audit": {
+    "raw_rows": 8846,
+    "cleaned_rows": 8766,
+    "duplicates_removed": 80,
+    "negative_glitches_fixed": 30,
+    "missing_values_before": 678,
+    "missing_values_after": 0
+  },
+  "highlights": {
+    "mean_pm25": 122.1,
+    "mean_pm10": 226.1,
+    "mean_no2": 60.6,
+    "worst_month": "Nov",
+    "worst_month_pm25": 214.9,
+    "cleanest_month": "Jul",
+    "cleanest_month_pm25": 67.3,
+    "most_polluted_station": "Anand Vihar",
+    "severe_days_pct": 8.4
+  }
+}
