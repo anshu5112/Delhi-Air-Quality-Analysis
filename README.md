@@ -2,6 +2,8 @@
 
 **Tech Stack:** Python · Pandas · Matplotlib · Seaborn · Streamlit
 
+**Live demo:** [delhi-air-quality-analysis.streamlit.app](https://delhi-air-quality-analysis-3lxqmnuatiymxbwzrpj7ce.streamlit.app/)
+
 An end-to-end air quality analysis project examining **PM2.5, PM10, and NO2** across 6 Delhi monitoring stations (`2021–2024`). It cleans raw sensor data, compares trends by **month, season, year, and station**, and produces line charts, a Year × Month pollution heatmap, and an interactive Streamlit dashboard.
 
 ---
